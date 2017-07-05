@@ -1,0 +1,10 @@
+Welcome to the Let's Robot wiki!
+
+Add any information here that think may be helpful for other people creating robots
+
+
+Links:
+[http://news.runmyrobot.com/letsrobot-store/ Letsrobot Store]<br>
+[https://github.com/runmyrobot/runmyrobot/  Letsrobot Github]<br>
+[https://discord.gg/CpxUrk5 Letsrobot Discord channel]<br>
+[https://www.reddit.com/r/letsRobot/ Reddit page]<br>
