@@ -1,0 +1,31 @@
+== Mini PCs ==
+* Raspberry Pi
+* Orange Pi
+
+== Motor Drivers ==
+* [https://www.amazon.com/gp/product/B00TIY5JM8 Adafruit DC & Stepper Motor HAT for Raspberry Pi]
+* [https://thepihut.com/products/motozero MotoZero for Raspberry Pi Zero] (will also work with full sized Raspberry Pi) [https://cdn.shopify.com/s/files/1/0176/3274/files/MotoZero_User_Guide_1.2.pdf User Guide]
+* [https://www.pololu.com/product/2753 Pololu DRV8835 Dual Motor Driver Kit for Raspberry Pi]
+* [https://thepihut.com/collections/robotics/products/rpi-motor-controller-board-kit PicoCon RPi Motor Controller Board Kit]
+* [http://www.instructables.com/id/Control-DC-and-stepper-motors-with-L298N-Dual-Moto/ L298N Dual Motor Controller]
+* [http://4tronix.co.uk/store/index.php?rt=product/product&product_id=552 Picon Zero - Intelligent Robotics Controller for Raspberry Pi]
+* [http://4tronix.co.uk/store/index.php?rt=product/product&product_id=547 RoboHAT Robot Controller for Raspberry Pi]
+* [http://4tronix.co.uk/store/index.php?rt=product/product&product_id=543 PZM Pi Zero Motor Shim]
+
+==Servo Driver / PWM==
+*[https://www.adafruit.com/product/2327 Adafruit 16-Channel PWM/Servo HAT]
+
+== Motors ==
+* DC Motors
+* Servos
+
+== Robot Kits ==
+* [https://www.servocity.com/kits/robot-kits Servo City]
+* [http://4tronix.co.uk/store/index.php?rt=product/category&path=66_67 4tronix]
+* [http://www.robotshop.com/en/robot-kits.html RobotShop]
+* [https://www.robot-r-us.com/vmchk/robot-chassis.html ROBOT R US]
+* [https://hobbyking.com/en_us/robotics-diy-1/kits.html HobbyKing]
+* [http://www.active-robots.com/robots/robot-construction-kits Active Robots]
+* [https://www.pololu.com/category/2/robot-kits Pololu Robotics and Electronics]
+* [https://www.aliexpress.com/popular/robot-chassis-kit.html AliExpress]
+* [https://www.parallax.com/ Parallax Inc.]
