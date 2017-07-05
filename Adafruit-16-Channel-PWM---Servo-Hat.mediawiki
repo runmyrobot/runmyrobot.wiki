@@ -1,0 +1,22 @@
+[https://learn.adafruit.com/adafruit-16-channel-pwm-servo-hat-for-raspberry-pi Adafruit learn] <br>
+<br>
+pwm.setPWM(channel, on, off)  The Adafruit learn does a good job of explaining how things work, but very technical<br>
+<br>
+This is a real basic break down<br>
+<br>
+'''pwm.setPWM''' is used to send commands to servo<br>
+'''channel'''    is used to set the channel being used on the Adafruit HAT (0-15)<br>
+'''on'''         most of the time this will be set to 0<br>
+'''off'''        this is set to the position you want the servo to move to.  This takes some practice to figure out.  370 has been center for servos and ESC's I have used. (or close to center)<br>
+<br>
+So for example if you wanted your steering servo on channel 1 to center you would user '''pwm.setPWM(1, 0, 370)'''<br>
+If you wanted to steer left or right you would then either change the off to higher or lower number '''pwm.setPWM(1, 0, 390)'''<br>
+<br>
+<br>
+Keep in mind with ESC's most of them need to be armed before they will work.  You need to send the center command after power them on to arm them.<br>
+(ESC's can be dangerous, be sure to set fail safes like stop if loss of power.) <br>
+<br>
+<br>
+This info can be changed in the [https://github.com/runmyrobot/runmyrobot/blob/master/controller.py#L546 controller.py AdafruitPWM section] to get your bot moving. <br>
+
+I recommend using the example in the Adafruit Python library for testing vs using the controller.py<br>
