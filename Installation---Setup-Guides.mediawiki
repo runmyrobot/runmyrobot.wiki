@@ -1,0 +1,16 @@
+== Installing the Operating System == 
+# Download [https://downloads.raspberrypi.org/raspbian_lite_latest Raspbian]
+# Unzip raspbian
+# Insert SD card into your computer
+# Use disk imaging tool to write raspbian image file to your SD card  ([https://www.raspberrypi.org/documentation/installation/installing-images/README.md Installation guide] has good info on this part.)
+
+== Installing robot control and video scripts ==
+#Go to http://letsrobot.tv and create an account
+#Use the connect your robot link on letsrobot.tv, stay on this page you will need your RobotID and CameraID for next steps.
+#Once Rasbian is up and running open terminal
+#Use the following command to auto install all requirements. <nowiki>sudo wget https://raw.githubusercontent.com/runmyrobot/runmyrobot/master/scripts/install.sh -O /tmp/install.sh && bash /tmp/install.sh</nowiki>
+
+== Bringing your bot to life ==
+[https://runmyrobot.readme.io/docs/getting-started-1 Getting Started]
+#If you used the auto installer script a crontab entry was made to auto-start connection at every reboot.  This can be disabled by opening terminal, running crontab -e, and then removing the entry.
+#If you installed the software manually, customize the start_robot script in /runmyrobot/scripts to streamline starting everything up.
