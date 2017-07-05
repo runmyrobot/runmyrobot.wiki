@@ -1,0 +1,11 @@
+==Logitech Webcams==
+'''Problem''':  send_video.py :   [video4linux2,v412 @ 0x21a32e0] Cannot open video device /dev/video0: No such file or directory  /dev/video0: No such file or directory <br>
+'''Solution''':Update, this may not be needed, seems issue may be from other issue. <br>
+ set resolution for webcam before starting start_robot script.<br>
+         Command: v412-ctl --device=/dev/video0 --set-fmt-video=width=1280,height=720,pixelformat=1 <br> 
+         (width and height can be changed, but does not need to match send_video.py settings)
+<br>
+'''Problem''': send_video.py :  cannot open audio device hw:1 (no such file or directory) hw:1 input error.<br>
+'''Solution''': edit send_video.py line : <nowiki>audioCommandLine = '/usr/local/bin/ffmpeg -f alsa -ar 44100 -i hw:1 -ac 2 -f mpegts -codec:a mp2 -b:a 32k -muxdelay 0.001 http://%s:%s/hello/640/480/' % (server, audioPort)</nowiki> <br>
+-ac 1 was moved after hw:1 and change to -ac 2 having both as one causes collision.<br>
+Thanks escape for the help with ths one.<br>
