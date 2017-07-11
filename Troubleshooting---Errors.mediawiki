@@ -15,3 +15,5 @@ Thanks escape for the help with ths one.<br>
 ==Logitech webcam pro 9000==
 '''Problem''': send_video.py : Microphone not working or garbled.<br>
 '''Solution''': change -ar  48000 <br>
+'''Problem''':  Microphone not working at start of send_video.py. <br>
+'''Solution''':  After starting send_video.py, unplug usb cam and plug back in once or twice to get working. <br>
