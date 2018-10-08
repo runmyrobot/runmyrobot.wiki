@@ -1,13 +1,8 @@
 Welcome to the Let's Robot wiki!
 
-Add any information here that think may be helpful for other people creating robots
+Our updated current information resource area is here [https://letsrobot.readme.io/](https://letsrobot.readme.io/)
 
-
-Links: <br>
-
-* [https://www.youtube.com/watch?v=uzWNgoYJLqM RunMyRobot: Having the Internet as your Roommate]
-* [https://www.youtube.com/watch?v=gNGZK1haPds RunMyRobot.com - Pita talks to Amazon Alexa]
-* [http://news.runmyrobot.com/letsrobot-store/ Letsrobot Store]<br>
+Other Important Links:
 * [https://github.com/runmyrobot/runmyrobot/  Letsrobot Github]<br>
 * [https://discord.gg/CpxUrk5 Letsrobot Discord channel]<br>
 * [https://www.reddit.com/r/letsRobot/ Reddit page]<br>
