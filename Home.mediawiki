@@ -1,6 +1,6 @@
 Welcome to the Let's Robot wiki!
 
-Our updated current information resource area is here [https://letsrobot.readme.io/](https://letsrobot.readme.io/)
+Our updated current information resource area is here [https://letsrobot.readme.io/]
 
 Other Important Links:
 * [https://github.com/runmyrobot/runmyrobot/  Letsrobot Github]<br>
